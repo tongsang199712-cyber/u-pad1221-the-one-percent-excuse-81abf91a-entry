@@ -3,6 +3,7 @@
 [![make.fun · u-pad1221-the-one-percent-excuse-81abf91a](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
 [![rank](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/tongsang199712-cyber/u-pad1221-the-one-percent-excuse-81abf91a-entry/rank.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
 [![reward](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/tongsang199712-cyber/u-pad1221-the-one-percent-excuse-81abf91a-entry/reward.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+A one-line excuse from a laptop that died at one percent battery.
 
 ## The bounty
 
